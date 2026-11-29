@@ -1,6 +1,6 @@
 ![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg)
 
-# Tiny Tapeout Analog Project Template
+# A 6-bit Digital-to-Time Converter with On-Chip Characterization
 
 - [Read the documentation for project](docs/info.md)
 
